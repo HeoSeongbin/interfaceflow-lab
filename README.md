@@ -1,5 +1,7 @@
 # InterfaceFlow Lab
 
+**두 시스템이 실제로 데이터를 주고받는 과정과 결과를 화면으로 보여주고, 오류가 생겼을 때 어떻게 처리되는지 확인할 수 있는 테스트 도구입니다.**
+
 두 독립 Spring Boot 서버의 실제 HTTP 통신으로 전문 검증·매핑·장애·재시도·중복 처리·복구를 재현하고 추적하는 개발용 플랫폼입니다. 가상 데이터만 사용합니다.
 
 로컬 Testcontainers와 전체 Compose 스택 검증 결과는 [PROGRESS](docs/PROGRESS.md)에 기록합니다. GitHub Actions는 구성했으며 원격 실행은 별도 미검증입니다.
